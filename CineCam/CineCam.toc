@@ -1,0 +1,19 @@
+## Interface: 120107, 120200
+## Title: CineCam
+## Notes: Cinematic camera moves for filming: orbits, slides, tilts, dolly zooms, sequences, letterbox and a clean screen for recording.
+## Version: 1.0.0
+## Category: CineCam
+## SavedVariables: CineCamDB
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## AddonCompartmentFunc: CineCam_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: CineCam_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: CineCam_OnAddonCompartmentLeave
+
+Core.lua
+Presets.lua
+Engine.lua
+Overlay.lua
+Director.lua
+Widgets.lua
+UI.lua
+Commands.lua

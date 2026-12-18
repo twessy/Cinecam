@@ -1,0 +1,16 @@
+<Bindings>
+	<Binding name="CINECAM_TOGGLE" category="CineCam">CineCam_TogglePanel()</Binding>
+	<Binding name="CINECAM_PLAY" category="CineCam">CineCam_PlayShot()</Binding>
+	<Binding name="CINECAM_SEQUENCE" category="CineCam">CineCam_PlaySequence()</Binding>
+	<Binding name="CINECAM_STOP" category="CineCam">CineCam_Stop()</Binding>
+	<Binding name="CINECAM_MARK" category="CineCam">CineCam_MarkStart()</Binding>
+	<Binding name="CINECAM_UI" category="CineCam">CineCam_ToggleUI()</Binding>
+	<Binding name="CINECAM_ORBIT_LEFT" runOnUp="true" category="CineCam">CineCam_Manual("yaw", -1, keystate)</Binding>
+	<Binding name="CINECAM_ORBIT_RIGHT" runOnUp="true" category="CineCam">CineCam_Manual("yaw", 1, keystate)</Binding>
+	<Binding name="CINECAM_RISE" runOnUp="true" category="CineCam">CineCam_Manual("pitch", -1, keystate)</Binding>
+	<Binding name="CINECAM_SINK" runOnUp="true" category="CineCam">CineCam_Manual("pitch", 1, keystate)</Binding>
+	<Binding name="CINECAM_DOLLY_IN" runOnUp="true" category="CineCam">CineCam_Manual("zoom", -1, keystate)</Binding>
+	<Binding name="CINECAM_DOLLY_OUT" runOnUp="true" category="CineCam">CineCam_Manual("zoom", 1, keystate)</Binding>
+	<Binding name="CINECAM_SLIDE_LEFT" runOnUp="true" category="CineCam">CineCam_Manual("slide", -1, keystate)</Binding>
+	<Binding name="CINECAM_SLIDE_RIGHT" runOnUp="true" category="CineCam">CineCam_Manual("slide", 1, keystate)</Binding>
+</Bindings>
